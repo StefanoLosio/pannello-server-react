@@ -28,7 +28,7 @@ export function contaPerStato(servers, stato){
 
 export function cpuMedia(servers){
     const numeroServerOnline = servers.length - contaPerStato(servers, "offline")
-    if(numeroServerOnline>0){
+    if(numeroServerOnline > 0){
         var sommaCPU = 0
         servers.forEach(s => {
            sommaCPU += s.cpu 
@@ -39,7 +39,8 @@ export function cpuMedia(servers){
 }
 
 export function piuLento(servers){
-    if(servers.length > 0){
+    const numeroServerOnline = servers.length - contaPerStato(servers, "offline")
+    if(numeroServerOnline > 0){
         var lento = servers[0]
         servers.forEach(s => {
             if(s.online){

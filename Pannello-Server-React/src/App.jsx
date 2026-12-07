@@ -7,6 +7,7 @@ import Intestazione from './Intestazione'
 import SchedaServer from './SchedaServer'
 import GrigliaServer from './GrigliaServer'
 import ServerInEvidenza from './ServerInEvidenza'
+import Avvisi from './Avvisi'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -50,6 +51,7 @@ function App() {
       <GrigliaServer servers={servers}></GrigliaServer>
 
       <ServerInEvidenza cercato={cercato} server={trovaServer(servers,cercato)}></ServerInEvidenza>
+      <Avvisi elenco={avvisi}></Avvisi>
     </>
   )
 }
